@@ -2,7 +2,7 @@
 
 Freelance front-end developer based in Scotland. Since 2024 I've built production websites, online shops and booking sites in React, Next.js and TypeScript for small businesses and artists, from first brief to launch and ongoing support.
 
-**Available for:** freelance projects and front-end / web developer roles (remote, Scotland or Western Europe; UK and EU right to work).
+**Open to collaboration** on freelance projects, remote or across Scotland and Western Europe.
 
 ## Selected work
 
