@@ -6,7 +6,7 @@ Freelance front-end developer based in Scotland. Since 2024 I've built productio
 
 ## Selected work
 
-- **[Duncaan Holidays](https://duncaanholidays.com)** ([code](https://github.com/lpscrim/richard-fiona)): booking site with online payments, owner login and an admin area for listings, pricing and content. Next.js, TypeScript, Prisma, PostgreSQL, Stripe.
+- **[Duncaan Holidays](https://duncaanholidays.com)** ([code](https://github.com/lpscrim/richard-fiona)): booking site with a Stripe booking flow (currently set to booking requests at the client's request), owner login and an admin area for listings, pricing and content. Next.js, TypeScript, Prisma, PostgreSQL, Stripe.
 - **[John Sloan Pottery](https://john-sloan-pottery.vercel.app)** ([code](https://github.com/lpscrim/john-sloan-pottery)): artist shop with a custom mug builder, Stripe checkout, admin dashboard and stock synced with Etsy. Next.js, TypeScript, Supabase, Stripe, Vitest.
 - **[Anna Maia Art](https://annamaiaart.com)** ([code](https://github.com/lpscrim/anna-art-shop)): art shop with gallery, cart, Stripe checkout and an admin area for products and stock. Next.js, TypeScript, Supabase, Stripe.
 - **[Hillside House](https://hillsidehouseelgol.com)** ([code](https://github.com/lpscrim/skye-house)): website for a holiday let on the Isle of Skye. Next.js, Tailwind CSS.
