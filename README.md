@@ -1,21 +1,21 @@
 # Hi, I'm Lewis
 
-I'm a front-end developer based in Crossford, Scotland. I build production websites and online shops in React, Next.js and TypeScript, and have worked as a freelancer since June 2024, taking client projects from brief to launch and live support. Before that I was a chef, an English teacher and a campsite manager, and I hold a BEng in Architectural Engineering.
+Freelance front-end developer based in Scotland. Since 2024 I've built production websites, online shops and booking sites in React, Next.js and TypeScript for small businesses and artists, from first brief to launch and ongoing support.
 
-**Looking for:** a junior front-end / web developer role (React, Next.js, Shopify or headless commerce), remote, in Scotland or in Western Europe. I have the right to work in the UK and EU.
+**Available for:** freelance projects and front-end / web developer roles (remote, Scotland or Western Europe; UK and EU right to work).
 
-## Projects
+## Selected work
 
-- **[John Sloan Pottery](https://github.com/lpscrim/john-sloan-pottery)** ([live](https://john-sloan-pottery.vercel.app)): artist shop with a custom mug builder, Stripe checkout, admin dashboard and stock synced with Etsy. Next.js, TypeScript, Supabase, Stripe, Vitest.
-- **[Anna Maia Art](https://github.com/lpscrim/anna-art-shop)** ([live](https://annamaiaart.com)): art shop with gallery, cart, Stripe checkout and an admin area for products and stock. Next.js, TypeScript, Supabase, Stripe.
-- **[No Grout About It](https://github.com/lpscrim/no-grout)** ([live](https://nogroutaboutit.netlify.app)): site refresh for a tiling business with Sanity CMS so the owner edits their own content. Next.js, Sanity.
-
-More client work (booking site with payments and admin, outdoor clothing brand, Shopify kiosk) is in private repositories; happy to talk through it.
+- **[Duncaan Holidays](https://duncaanholidays.com)**: booking site with online payments, owner login and an admin area for listings, pricing and content. Next.js, TypeScript, Prisma, PostgreSQL, Stripe.
+- **[John Sloan Pottery](https://john-sloan-pottery.vercel.app)** ([code](https://github.com/lpscrim/john-sloan-pottery)): artist shop with a custom mug builder, Stripe checkout, admin dashboard and stock synced with Etsy. Next.js, TypeScript, Supabase, Stripe, Vitest.
+- **[Anna Maia Art](https://annamaiaart.com)** ([code](https://github.com/lpscrim/anna-art-shop)): art shop with gallery, cart, Stripe checkout and an admin area for products and stock. Next.js, TypeScript, Supabase, Stripe.
+- **[Hillside House](https://hillsidehouseelgol.com)**: website for a holiday let on the Isle of Skye. Next.js, Tailwind CSS.
+- **[Cioch](https://cioch-direct.co.uk)**: content-driven refresh for a Scottish outdoor clothing brand. Next.js, Sanity.
+- **[No Grout About It](https://nogroutaboutit.netlify.app)** ([code](https://github.com/lpscrim/no-grout)): site for a tiling business with Sanity CMS so the owner edits their own content. Next.js, Sanity.
 
 ## Skills
-TypeScript, JavaScript, React, Next.js, Tailwind CSS, Redux, Sanity, Shopify (Liquid), Supabase, PostgreSQL, Prisma, Stripe, REST APIs.
-I'm currently learning the Shopify Storefront API for a headless storefront.
+TypeScript, JavaScript, React, Next.js, Tailwind CSS, Redux, Sanity, Shopify (Liquid), Supabase, PostgreSQL, Prisma, Stripe, REST APIs, Vitest.
 
-## Find me
+## Get in touch
 - Website: [lewisscrimgeour.com](https://lewisscrimgeour.com)
 - LinkedIn: [lewisscrimgeour-13389b243](https://www.linkedin.com/in/lewisscrimgeour-13389b243)
